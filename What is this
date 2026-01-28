@@ -1,0 +1,7 @@
+echo "# RaPi_BMO-Project" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/EnJineer127/RaPi_BMO-Project.git
+git push -u origin main
